@@ -1,0 +1,1802 @@
+[
+  {
+    "battery_id": "EV-2026-00001",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 41.6,
+    "performance_class": "A - Low footprint"
+  },
+  {
+    "battery_id": "EV-2026-00002",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 70.2,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00003",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 48.1,
+    "performance_class": "A - Low footprint"
+  },
+  {
+    "battery_id": "EV-2026-00004",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 85.7,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00005",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 44.5,
+    "performance_class": "A - Low footprint"
+  },
+  {
+    "battery_id": "EV-2026-00006",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 76.1,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00007",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 55.4,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00008",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 65.9,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00009",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 63.6,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00010",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 49.2,
+    "performance_class": "A - Low footprint"
+  },
+  {
+    "battery_id": "EV-2026-00011",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 79.2,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00012",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 69.8,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00013",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 62.9,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00014",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 86.9,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00015",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 89.0,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00016",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 84.9,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00017",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 41.9,
+    "performance_class": "A - Low footprint"
+  },
+  {
+    "battery_id": "EV-2026-00018",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 45.8,
+    "performance_class": "A - Low footprint"
+  },
+  {
+    "battery_id": "EV-2026-00019",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 66.9,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00020",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 87.0,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00021",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 48.5,
+    "performance_class": "A - Low footprint"
+  },
+  {
+    "battery_id": "EV-2026-00022",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 59.2,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00023",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 85.3,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00024",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 47.5,
+    "performance_class": "A - Low footprint"
+  },
+  {
+    "battery_id": "EV-2026-00025",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 84.6,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00026",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 61.4,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00027",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 42.0,
+    "performance_class": "A - Low footprint"
+  },
+  {
+    "battery_id": "EV-2026-00028",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 73.9,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00029",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 88.0,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00030",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 58.9,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00031",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 64.5,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00032",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 46.0,
+    "performance_class": "A - Low footprint"
+  },
+  {
+    "battery_id": "EV-2026-00033",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 87.2,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00034",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 89.7,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00035",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 48.7,
+    "performance_class": "A - Low footprint"
+  },
+  {
+    "battery_id": "EV-2026-00036",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 81.3,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00037",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 88.1,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00038",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 48.0,
+    "performance_class": "A - Low footprint"
+  },
+  {
+    "battery_id": "EV-2026-00039",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 50.2,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00040",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 54.6,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00041",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 89.9,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00042",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 89.4,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00043",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 53.3,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00044",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 48.3,
+    "performance_class": "A - Low footprint"
+  },
+  {
+    "battery_id": "EV-2026-00045",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 52.7,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00046",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 54.8,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00047",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 46.8,
+    "performance_class": "A - Low footprint"
+  },
+  {
+    "battery_id": "EV-2026-00048",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 85.7,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00049",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 73.6,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00050",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 64.6,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00051",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 51.8,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00052",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 43.4,
+    "performance_class": "A - Low footprint"
+  },
+  {
+    "battery_id": "EV-2026-00053",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 40.8,
+    "performance_class": "A - Low footprint"
+  },
+  {
+    "battery_id": "EV-2026-00054",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 75.6,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00055",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 62.7,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00056",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 73.5,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00057",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 82.3,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00058",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 47.9,
+    "performance_class": "A - Low footprint"
+  },
+  {
+    "battery_id": "EV-2026-00059",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 54.2,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00060",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 51.5,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00061",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 74.5,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00062",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 51.8,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00063",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 53.7,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00064",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 47.5,
+    "performance_class": "A - Low footprint"
+  },
+  {
+    "battery_id": "EV-2026-00065",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 71.5,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00066",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 72.2,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00067",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 66.3,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00068",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 63.5,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00069",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 46.2,
+    "performance_class": "A - Low footprint"
+  },
+  {
+    "battery_id": "EV-2026-00070",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 72.5,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00071",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 51.9,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00072",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 87.7,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00073",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 48.8,
+    "performance_class": "A - Low footprint"
+  },
+  {
+    "battery_id": "EV-2026-00074",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 83.1,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00075",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 49.0,
+    "performance_class": "A - Low footprint"
+  },
+  {
+    "battery_id": "EV-2026-00076",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 77.5,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00077",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 53.9,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00078",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 74.1,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00079",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 80.2,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00080",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 79.0,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00081",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 71.3,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00082",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 71.4,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00083",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 78.0,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00084",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 55.4,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00085",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 58.3,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00086",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 65.5,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00087",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 56.6,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00088",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 55.7,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00089",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 72.2,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00090",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 89.0,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00091",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 69.3,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00092",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 72.3,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00093",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 64.7,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00094",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 65.8,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00095",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 63.3,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00096",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 73.2,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00097",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 75.8,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00098",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 67.1,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00099",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 83.0,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00100",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 78.3,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00101",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 85.8,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00102",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 79.3,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00103",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 86.1,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00104",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 77.3,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00105",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 82.0,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00106",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 48.4,
+    "performance_class": "A - Low footprint"
+  },
+  {
+    "battery_id": "EV-2026-00107",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 43.0,
+    "performance_class": "A - Low footprint"
+  },
+  {
+    "battery_id": "EV-2026-00108",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 71.0,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00109",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 44.1,
+    "performance_class": "A - Low footprint"
+  },
+  {
+    "battery_id": "EV-2026-00110",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 69.4,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00111",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 70.3,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00112",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 79.2,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00113",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 69.9,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00114",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 64.2,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00115",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 55.7,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00116",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 43.5,
+    "performance_class": "A - Low footprint"
+  },
+  {
+    "battery_id": "EV-2026-00117",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 80.6,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00118",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 69.0,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00119",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 74.8,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00120",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 72.0,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00121",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 64.5,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00122",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 65.5,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00123",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 68.1,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00124",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 45.7,
+    "performance_class": "A - Low footprint"
+  },
+  {
+    "battery_id": "EV-2026-00125",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 45.9,
+    "performance_class": "A - Low footprint"
+  },
+  {
+    "battery_id": "EV-2026-00126",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 65.7,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00127",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 62.6,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00128",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 64.7,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00129",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 55.1,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00130",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 66.0,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00131",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 68.2,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00132",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 70.0,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00133",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 89.3,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00134",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 75.6,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00135",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 70.6,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00136",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 80.4,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00137",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 52.2,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00138",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 43.4,
+    "performance_class": "A - Low footprint"
+  },
+  {
+    "battery_id": "EV-2026-00139",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 40.3,
+    "performance_class": "A - Low footprint"
+  },
+  {
+    "battery_id": "EV-2026-00140",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 82.3,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00141",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 53.6,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00142",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 74.8,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00143",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 43.1,
+    "performance_class": "A - Low footprint"
+  },
+  {
+    "battery_id": "EV-2026-00144",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 86.2,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00145",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 61.0,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00146",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 54.0,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00147",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 69.6,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00148",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 75.8,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00149",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 79.6,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00150",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 51.0,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00151",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 76.0,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00152",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 57.1,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00153",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 86.3,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00154",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 44.1,
+    "performance_class": "A - Low footprint"
+  },
+  {
+    "battery_id": "EV-2026-00155",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 74.8,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00156",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 89.1,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00157",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 59.9,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00158",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 63.7,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00159",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 51.4,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00160",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 82.6,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00161",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 83.5,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00162",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 40.4,
+    "performance_class": "A - Low footprint"
+  },
+  {
+    "battery_id": "EV-2026-00163",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 82.2,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00164",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 73.0,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00165",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 72.9,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00166",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 87.2,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00167",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 42.9,
+    "performance_class": "A - Low footprint"
+  },
+  {
+    "battery_id": "EV-2026-00168",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 81.7,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00169",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 84.4,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00170",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 72.0,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00171",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 45.0,
+    "performance_class": "A - Low footprint"
+  },
+  {
+    "battery_id": "EV-2026-00172",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 64.8,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00173",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 83.7,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00174",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 88.1,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00175",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 74.2,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00176",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 73.8,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00177",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 51.7,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00178",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 42.7,
+    "performance_class": "A - Low footprint"
+  },
+  {
+    "battery_id": "EV-2026-00179",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 77.1,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00180",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 61.6,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00181",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 46.7,
+    "performance_class": "A - Low footprint"
+  },
+  {
+    "battery_id": "EV-2026-00182",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 68.5,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00183",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 77.7,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00184",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 81.5,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00185",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 63.3,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00186",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 84.2,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00187",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 65.8,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00188",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 75.1,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00189",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 59.5,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00190",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 77.3,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00191",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 50.6,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00192",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 64.4,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00193",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 75.6,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00194",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 84.6,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00195",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 40.5,
+    "performance_class": "A - Low footprint"
+  },
+  {
+    "battery_id": "EV-2026-00196",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 50.3,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00197",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 43.9,
+    "performance_class": "A - Low footprint"
+  },
+  {
+    "battery_id": "EV-2026-00198",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 80.8,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00199",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 48.3,
+    "performance_class": "A - Low footprint"
+  },
+  {
+    "battery_id": "EV-2026-00200",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 69.5,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00201",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 81.4,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00202",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 67.2,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00203",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 74.0,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00204",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 65.4,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00205",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 89.2,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00206",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 40.0,
+    "performance_class": "A - Low footprint"
+  },
+  {
+    "battery_id": "EV-2026-00207",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 60.4,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00208",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 89.7,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00209",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 87.4,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00210",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 82.9,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00211",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 65.1,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00212",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 57.2,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00213",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 63.6,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00214",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 86.6,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00215",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 86.4,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00216",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 51.7,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00217",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 55.5,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00218",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 68.2,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00219",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 87.3,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00220",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 78.2,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00221",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 41.1,
+    "performance_class": "A - Low footprint"
+  },
+  {
+    "battery_id": "EV-2026-00222",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 78.8,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00223",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 47.9,
+    "performance_class": "A - Low footprint"
+  },
+  {
+    "battery_id": "EV-2026-00224",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 52.2,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00225",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 72.2,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00226",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 53.8,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00227",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 66.9,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00228",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 59.4,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00229",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 79.7,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00230",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 71.9,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00231",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 70.4,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00232",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 74.5,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00233",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 79.6,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00234",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 42.1,
+    "performance_class": "A - Low footprint"
+  },
+  {
+    "battery_id": "EV-2026-00235",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 42.5,
+    "performance_class": "A - Low footprint"
+  },
+  {
+    "battery_id": "EV-2026-00236",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 60.7,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00237",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 83.4,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00238",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 48.5,
+    "performance_class": "A - Low footprint"
+  },
+  {
+    "battery_id": "EV-2026-00239",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 64.2,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00240",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 43.1,
+    "performance_class": "A - Low footprint"
+  },
+  {
+    "battery_id": "EV-2026-00241",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 50.3,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00242",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 78.3,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00243",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 82.3,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00244",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 70.9,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00245",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 89.2,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00246",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 45.7,
+    "performance_class": "A - Low footprint"
+  },
+  {
+    "battery_id": "EV-2026-00247",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 66.2,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00248",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 71.3,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00249",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 71.0,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00250",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 75.0,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00251",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 50.5,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00252",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 54.5,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00253",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 40.3,
+    "performance_class": "A - Low footprint"
+  },
+  {
+    "battery_id": "EV-2026-00254",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 81.8,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00255",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 75.3,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00256",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 64.2,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00257",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 72.9,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00258",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 67.1,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00259",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 71.5,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00260",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 63.5,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00261",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 68.7,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00262",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 79.2,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00263",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 78.6,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00264",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 85.7,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00265",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 59.7,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00266",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 89.5,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00267",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 67.3,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00268",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 74.2,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00269",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 79.3,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00270",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 69.6,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00271",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 76.7,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00272",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 55.8,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00273",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 67.4,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00274",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 82.8,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00275",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 59.4,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00276",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 76.4,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00277",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 79.0,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00278",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 45.3,
+    "performance_class": "A - Low footprint"
+  },
+  {
+    "battery_id": "EV-2026-00279",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 40.8,
+    "performance_class": "A - Low footprint"
+  },
+  {
+    "battery_id": "EV-2026-00280",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 52.1,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00281",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 68.8,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00282",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 47.9,
+    "performance_class": "A - Low footprint"
+  },
+  {
+    "battery_id": "EV-2026-00283",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 79.1,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00284",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 48.8,
+    "performance_class": "A - Low footprint"
+  },
+  {
+    "battery_id": "EV-2026-00285",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 56.3,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00286",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 76.0,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00287",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 85.3,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00288",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 60.9,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00289",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 55.2,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00290",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 53.5,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00291",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 51.9,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00292",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 62.6,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00293",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 54.7,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00294",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 62.3,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00295",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 73.3,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00296",
+    "chemistry": "NMC",
+    "carbon_footprint_kgCO2_per_kWh": 65.0,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00297",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 60.1,
+    "performance_class": "B - Moderate footprint"
+  },
+  {
+    "battery_id": "EV-2026-00298",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 73.3,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00299",
+    "chemistry": "NCA",
+    "carbon_footprint_kgCO2_per_kWh": 84.8,
+    "performance_class": "C - High footprint"
+  },
+  {
+    "battery_id": "EV-2026-00300",
+    "chemistry": "LFP",
+    "carbon_footprint_kgCO2_per_kWh": 50.0,
+    "performance_class": "B - Moderate footprint"
+  }
+]

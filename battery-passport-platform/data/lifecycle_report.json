@@ -1,0 +1,2102 @@
+[
+  {
+    "battery_id": "EV-2026-00001",
+    "chemistry": "NCA",
+    "state_of_health_pct": 82.6,
+    "current_recorded_status": "second_life",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00002",
+    "chemistry": "NMC",
+    "state_of_health_pct": 86.6,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00003",
+    "chemistry": "NMC",
+    "state_of_health_pct": 86.0,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00004",
+    "chemistry": "NCA",
+    "state_of_health_pct": 96.5,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00005",
+    "chemistry": "NMC",
+    "state_of_health_pct": 81.5,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00006",
+    "chemistry": "NMC",
+    "state_of_health_pct": 95.3,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00007",
+    "chemistry": "NMC",
+    "state_of_health_pct": 94.5,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00008",
+    "chemistry": "NCA",
+    "state_of_health_pct": 70.2,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - recommend second-life reuse"
+  },
+  {
+    "battery_id": "EV-2026-00009",
+    "chemistry": "LFP",
+    "state_of_health_pct": 80.6,
+    "current_recorded_status": "second_life",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00010",
+    "chemistry": "NCA",
+    "state_of_health_pct": 89.6,
+    "current_recorded_status": "recycled",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00011",
+    "chemistry": "NMC",
+    "state_of_health_pct": 75.7,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - recommend second-life reuse"
+  },
+  {
+    "battery_id": "EV-2026-00012",
+    "chemistry": "NMC",
+    "state_of_health_pct": 88.6,
+    "current_recorded_status": "second_life",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00013",
+    "chemistry": "NCA",
+    "state_of_health_pct": 78.0,
+    "current_recorded_status": "second_life",
+    "recommended_action": "Degraded - recommend second-life reuse"
+  },
+  {
+    "battery_id": "EV-2026-00014",
+    "chemistry": "LFP",
+    "state_of_health_pct": 78.5,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - flagged unsuitable for second life, recommend inspection"
+  },
+  {
+    "battery_id": "EV-2026-00015",
+    "chemistry": "LFP",
+    "state_of_health_pct": 72.3,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - recommend second-life reuse"
+  },
+  {
+    "battery_id": "EV-2026-00016",
+    "chemistry": "LFP",
+    "state_of_health_pct": 97.8,
+    "current_recorded_status": "recycled",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00017",
+    "chemistry": "NMC",
+    "state_of_health_pct": 94.6,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00018",
+    "chemistry": "LFP",
+    "state_of_health_pct": 73.3,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - flagged unsuitable for second life, recommend inspection"
+  },
+  {
+    "battery_id": "EV-2026-00019",
+    "chemistry": "LFP",
+    "state_of_health_pct": 72.1,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - flagged unsuitable for second life, recommend inspection"
+  },
+  {
+    "battery_id": "EV-2026-00020",
+    "chemistry": "NMC",
+    "state_of_health_pct": 86.4,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00021",
+    "chemistry": "NCA",
+    "state_of_health_pct": 94.6,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00022",
+    "chemistry": "NMC",
+    "state_of_health_pct": 76.6,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - flagged unsuitable for second life, recommend inspection"
+  },
+  {
+    "battery_id": "EV-2026-00023",
+    "chemistry": "NMC",
+    "state_of_health_pct": 92.6,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00024",
+    "chemistry": "LFP",
+    "state_of_health_pct": 79.9,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - flagged unsuitable for second life, recommend inspection"
+  },
+  {
+    "battery_id": "EV-2026-00025",
+    "chemistry": "LFP",
+    "state_of_health_pct": 76.6,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - flagged unsuitable for second life, recommend inspection"
+  },
+  {
+    "battery_id": "EV-2026-00026",
+    "chemistry": "NCA",
+    "state_of_health_pct": 83.6,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00027",
+    "chemistry": "LFP",
+    "state_of_health_pct": 73.8,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - recommend second-life reuse"
+  },
+  {
+    "battery_id": "EV-2026-00028",
+    "chemistry": "LFP",
+    "state_of_health_pct": 73.1,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - recommend second-life reuse"
+  },
+  {
+    "battery_id": "EV-2026-00029",
+    "chemistry": "NMC",
+    "state_of_health_pct": 92.0,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00030",
+    "chemistry": "LFP",
+    "state_of_health_pct": 93.9,
+    "current_recorded_status": "second_life",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00031",
+    "chemistry": "LFP",
+    "state_of_health_pct": 89.9,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00032",
+    "chemistry": "LFP",
+    "state_of_health_pct": 78.3,
+    "current_recorded_status": "recycled",
+    "recommended_action": "Degraded - flagged unsuitable for second life, recommend inspection"
+  },
+  {
+    "battery_id": "EV-2026-00033",
+    "chemistry": "NMC",
+    "state_of_health_pct": 84.1,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00034",
+    "chemistry": "LFP",
+    "state_of_health_pct": 81.4,
+    "current_recorded_status": "second_life",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00035",
+    "chemistry": "LFP",
+    "state_of_health_pct": 71.0,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - flagged unsuitable for second life, recommend inspection"
+  },
+  {
+    "battery_id": "EV-2026-00036",
+    "chemistry": "NMC",
+    "state_of_health_pct": 73.7,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - flagged unsuitable for second life, recommend inspection"
+  },
+  {
+    "battery_id": "EV-2026-00037",
+    "chemistry": "NCA",
+    "state_of_health_pct": 92.9,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00038",
+    "chemistry": "LFP",
+    "state_of_health_pct": 83.6,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00039",
+    "chemistry": "LFP",
+    "state_of_health_pct": 70.9,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - recommend second-life reuse"
+  },
+  {
+    "battery_id": "EV-2026-00040",
+    "chemistry": "NCA",
+    "state_of_health_pct": 83.7,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00041",
+    "chemistry": "NCA",
+    "state_of_health_pct": 86.6,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00042",
+    "chemistry": "NMC",
+    "state_of_health_pct": 85.1,
+    "current_recorded_status": "second_life",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00043",
+    "chemistry": "LFP",
+    "state_of_health_pct": 81.4,
+    "current_recorded_status": "second_life",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00044",
+    "chemistry": "NCA",
+    "state_of_health_pct": 80.8,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00045",
+    "chemistry": "NCA",
+    "state_of_health_pct": 74.7,
+    "current_recorded_status": "recycled",
+    "recommended_action": "Degraded - flagged unsuitable for second life, recommend inspection"
+  },
+  {
+    "battery_id": "EV-2026-00046",
+    "chemistry": "NCA",
+    "state_of_health_pct": 70.2,
+    "current_recorded_status": "second_life",
+    "recommended_action": "Degraded - recommend second-life reuse"
+  },
+  {
+    "battery_id": "EV-2026-00047",
+    "chemistry": "LFP",
+    "state_of_health_pct": 87.4,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00048",
+    "chemistry": "LFP",
+    "state_of_health_pct": 84.0,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00049",
+    "chemistry": "NCA",
+    "state_of_health_pct": 90.2,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00050",
+    "chemistry": "LFP",
+    "state_of_health_pct": 90.1,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00051",
+    "chemistry": "NMC",
+    "state_of_health_pct": 81.9,
+    "current_recorded_status": "second_life",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00052",
+    "chemistry": "LFP",
+    "state_of_health_pct": 93.2,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00053",
+    "chemistry": "NMC",
+    "state_of_health_pct": 84.3,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00054",
+    "chemistry": "NCA",
+    "state_of_health_pct": 73.8,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - flagged unsuitable for second life, recommend inspection"
+  },
+  {
+    "battery_id": "EV-2026-00055",
+    "chemistry": "NCA",
+    "state_of_health_pct": 98.6,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00056",
+    "chemistry": "NMC",
+    "state_of_health_pct": 99.1,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00057",
+    "chemistry": "NCA",
+    "state_of_health_pct": 70.9,
+    "current_recorded_status": "second_life",
+    "recommended_action": "Degraded - flagged unsuitable for second life, recommend inspection"
+  },
+  {
+    "battery_id": "EV-2026-00058",
+    "chemistry": "NMC",
+    "state_of_health_pct": 74.7,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - recommend second-life reuse"
+  },
+  {
+    "battery_id": "EV-2026-00059",
+    "chemistry": "LFP",
+    "state_of_health_pct": 81.9,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00060",
+    "chemistry": "NMC",
+    "state_of_health_pct": 83.1,
+    "current_recorded_status": "second_life",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00061",
+    "chemistry": "LFP",
+    "state_of_health_pct": 85.7,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00062",
+    "chemistry": "LFP",
+    "state_of_health_pct": 98.5,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00063",
+    "chemistry": "NCA",
+    "state_of_health_pct": 71.7,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - recommend second-life reuse"
+  },
+  {
+    "battery_id": "EV-2026-00064",
+    "chemistry": "NMC",
+    "state_of_health_pct": 85.1,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00065",
+    "chemistry": "LFP",
+    "state_of_health_pct": 77.6,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - recommend second-life reuse"
+  },
+  {
+    "battery_id": "EV-2026-00066",
+    "chemistry": "NCA",
+    "state_of_health_pct": 85.3,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00067",
+    "chemistry": "LFP",
+    "state_of_health_pct": 74.9,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - recommend second-life reuse"
+  },
+  {
+    "battery_id": "EV-2026-00068",
+    "chemistry": "LFP",
+    "state_of_health_pct": 93.1,
+    "current_recorded_status": "recycled",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00069",
+    "chemistry": "NMC",
+    "state_of_health_pct": 72.8,
+    "current_recorded_status": "second_life",
+    "recommended_action": "Degraded - flagged unsuitable for second life, recommend inspection"
+  },
+  {
+    "battery_id": "EV-2026-00070",
+    "chemistry": "LFP",
+    "state_of_health_pct": 92.8,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00071",
+    "chemistry": "NMC",
+    "state_of_health_pct": 70.5,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - recommend second-life reuse"
+  },
+  {
+    "battery_id": "EV-2026-00072",
+    "chemistry": "LFP",
+    "state_of_health_pct": 96.2,
+    "current_recorded_status": "recycled",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00073",
+    "chemistry": "NCA",
+    "state_of_health_pct": 71.9,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - recommend second-life reuse"
+  },
+  {
+    "battery_id": "EV-2026-00074",
+    "chemistry": "NMC",
+    "state_of_health_pct": 96.7,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00075",
+    "chemistry": "LFP",
+    "state_of_health_pct": 83.4,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00076",
+    "chemistry": "LFP",
+    "state_of_health_pct": 73.8,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - flagged unsuitable for second life, recommend inspection"
+  },
+  {
+    "battery_id": "EV-2026-00077",
+    "chemistry": "NMC",
+    "state_of_health_pct": 77.9,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - flagged unsuitable for second life, recommend inspection"
+  },
+  {
+    "battery_id": "EV-2026-00078",
+    "chemistry": "LFP",
+    "state_of_health_pct": 78.7,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - recommend second-life reuse"
+  },
+  {
+    "battery_id": "EV-2026-00079",
+    "chemistry": "NCA",
+    "state_of_health_pct": 100.0,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00080",
+    "chemistry": "LFP",
+    "state_of_health_pct": 97.3,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00081",
+    "chemistry": "NMC",
+    "state_of_health_pct": 89.8,
+    "current_recorded_status": "second_life",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00082",
+    "chemistry": "NMC",
+    "state_of_health_pct": 83.6,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00083",
+    "chemistry": "LFP",
+    "state_of_health_pct": 83.5,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00084",
+    "chemistry": "NCA",
+    "state_of_health_pct": 87.5,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00085",
+    "chemistry": "NCA",
+    "state_of_health_pct": 81.6,
+    "current_recorded_status": "second_life",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00086",
+    "chemistry": "NCA",
+    "state_of_health_pct": 85.6,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00087",
+    "chemistry": "LFP",
+    "state_of_health_pct": 78.0,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - recommend second-life reuse"
+  },
+  {
+    "battery_id": "EV-2026-00088",
+    "chemistry": "LFP",
+    "state_of_health_pct": 91.2,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00089",
+    "chemistry": "LFP",
+    "state_of_health_pct": 86.7,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00090",
+    "chemistry": "NMC",
+    "state_of_health_pct": 78.6,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - recommend second-life reuse"
+  },
+  {
+    "battery_id": "EV-2026-00091",
+    "chemistry": "NCA",
+    "state_of_health_pct": 73.0,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - flagged unsuitable for second life, recommend inspection"
+  },
+  {
+    "battery_id": "EV-2026-00092",
+    "chemistry": "NMC",
+    "state_of_health_pct": 82.5,
+    "current_recorded_status": "recycled",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00093",
+    "chemistry": "LFP",
+    "state_of_health_pct": 79.9,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - flagged unsuitable for second life, recommend inspection"
+  },
+  {
+    "battery_id": "EV-2026-00094",
+    "chemistry": "NMC",
+    "state_of_health_pct": 79.7,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - recommend second-life reuse"
+  },
+  {
+    "battery_id": "EV-2026-00095",
+    "chemistry": "LFP",
+    "state_of_health_pct": 89.2,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00096",
+    "chemistry": "NMC",
+    "state_of_health_pct": 83.4,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00097",
+    "chemistry": "NMC",
+    "state_of_health_pct": 74.0,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - flagged unsuitable for second life, recommend inspection"
+  },
+  {
+    "battery_id": "EV-2026-00098",
+    "chemistry": "LFP",
+    "state_of_health_pct": 78.6,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - recommend second-life reuse"
+  },
+  {
+    "battery_id": "EV-2026-00099",
+    "chemistry": "NCA",
+    "state_of_health_pct": 95.0,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00100",
+    "chemistry": "NCA",
+    "state_of_health_pct": 76.2,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - recommend second-life reuse"
+  },
+  {
+    "battery_id": "EV-2026-00101",
+    "chemistry": "NCA",
+    "state_of_health_pct": 79.1,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - recommend second-life reuse"
+  },
+  {
+    "battery_id": "EV-2026-00102",
+    "chemistry": "NMC",
+    "state_of_health_pct": 92.6,
+    "current_recorded_status": "second_life",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00103",
+    "chemistry": "NCA",
+    "state_of_health_pct": 78.1,
+    "current_recorded_status": "second_life",
+    "recommended_action": "Degraded - recommend second-life reuse"
+  },
+  {
+    "battery_id": "EV-2026-00104",
+    "chemistry": "NCA",
+    "state_of_health_pct": 97.5,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00105",
+    "chemistry": "LFP",
+    "state_of_health_pct": 70.5,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - flagged unsuitable for second life, recommend inspection"
+  },
+  {
+    "battery_id": "EV-2026-00106",
+    "chemistry": "LFP",
+    "state_of_health_pct": 97.5,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00107",
+    "chemistry": "NMC",
+    "state_of_health_pct": 70.2,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - flagged unsuitable for second life, recommend inspection"
+  },
+  {
+    "battery_id": "EV-2026-00108",
+    "chemistry": "NCA",
+    "state_of_health_pct": 98.8,
+    "current_recorded_status": "recycled",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00109",
+    "chemistry": "LFP",
+    "state_of_health_pct": 97.6,
+    "current_recorded_status": "second_life",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00110",
+    "chemistry": "NCA",
+    "state_of_health_pct": 74.9,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - flagged unsuitable for second life, recommend inspection"
+  },
+  {
+    "battery_id": "EV-2026-00111",
+    "chemistry": "LFP",
+    "state_of_health_pct": 89.0,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00112",
+    "chemistry": "LFP",
+    "state_of_health_pct": 98.3,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00113",
+    "chemistry": "NMC",
+    "state_of_health_pct": 91.7,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00114",
+    "chemistry": "NCA",
+    "state_of_health_pct": 83.7,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00115",
+    "chemistry": "LFP",
+    "state_of_health_pct": 79.8,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - flagged unsuitable for second life, recommend inspection"
+  },
+  {
+    "battery_id": "EV-2026-00116",
+    "chemistry": "NMC",
+    "state_of_health_pct": 77.3,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - recommend second-life reuse"
+  },
+  {
+    "battery_id": "EV-2026-00117",
+    "chemistry": "LFP",
+    "state_of_health_pct": 75.0,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - recommend second-life reuse"
+  },
+  {
+    "battery_id": "EV-2026-00118",
+    "chemistry": "NCA",
+    "state_of_health_pct": 99.9,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00119",
+    "chemistry": "NMC",
+    "state_of_health_pct": 95.5,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00120",
+    "chemistry": "NCA",
+    "state_of_health_pct": 87.8,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00121",
+    "chemistry": "LFP",
+    "state_of_health_pct": 80.4,
+    "current_recorded_status": "second_life",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00122",
+    "chemistry": "LFP",
+    "state_of_health_pct": 89.1,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00123",
+    "chemistry": "LFP",
+    "state_of_health_pct": 75.0,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - recommend second-life reuse"
+  },
+  {
+    "battery_id": "EV-2026-00124",
+    "chemistry": "LFP",
+    "state_of_health_pct": 94.7,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00125",
+    "chemistry": "NMC",
+    "state_of_health_pct": 75.0,
+    "current_recorded_status": "second_life",
+    "recommended_action": "Degraded - recommend second-life reuse"
+  },
+  {
+    "battery_id": "EV-2026-00126",
+    "chemistry": "NMC",
+    "state_of_health_pct": 99.8,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00127",
+    "chemistry": "NMC",
+    "state_of_health_pct": 83.6,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00128",
+    "chemistry": "NCA",
+    "state_of_health_pct": 93.6,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00129",
+    "chemistry": "LFP",
+    "state_of_health_pct": 72.5,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - recommend second-life reuse"
+  },
+  {
+    "battery_id": "EV-2026-00130",
+    "chemistry": "LFP",
+    "state_of_health_pct": 90.8,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00131",
+    "chemistry": "NCA",
+    "state_of_health_pct": 97.6,
+    "current_recorded_status": "second_life",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00132",
+    "chemistry": "NMC",
+    "state_of_health_pct": 85.5,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00133",
+    "chemistry": "NCA",
+    "state_of_health_pct": 86.4,
+    "current_recorded_status": "recycled",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00134",
+    "chemistry": "NMC",
+    "state_of_health_pct": 72.5,
+    "current_recorded_status": "recycled",
+    "recommended_action": "Degraded - recommend second-life reuse"
+  },
+  {
+    "battery_id": "EV-2026-00135",
+    "chemistry": "NCA",
+    "state_of_health_pct": 70.4,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - recommend second-life reuse"
+  },
+  {
+    "battery_id": "EV-2026-00136",
+    "chemistry": "NCA",
+    "state_of_health_pct": 83.7,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00137",
+    "chemistry": "NMC",
+    "state_of_health_pct": 76.7,
+    "current_recorded_status": "second_life",
+    "recommended_action": "Degraded - flagged unsuitable for second life, recommend inspection"
+  },
+  {
+    "battery_id": "EV-2026-00138",
+    "chemistry": "LFP",
+    "state_of_health_pct": 86.6,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00139",
+    "chemistry": "LFP",
+    "state_of_health_pct": 70.0,
+    "current_recorded_status": "second_life",
+    "recommended_action": "Degraded - flagged unsuitable for second life, recommend inspection"
+  },
+  {
+    "battery_id": "EV-2026-00140",
+    "chemistry": "LFP",
+    "state_of_health_pct": 85.2,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00141",
+    "chemistry": "NMC",
+    "state_of_health_pct": 73.2,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - flagged unsuitable for second life, recommend inspection"
+  },
+  {
+    "battery_id": "EV-2026-00142",
+    "chemistry": "NCA",
+    "state_of_health_pct": 99.1,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00143",
+    "chemistry": "NMC",
+    "state_of_health_pct": 90.6,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00144",
+    "chemistry": "NMC",
+    "state_of_health_pct": 75.2,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - recommend second-life reuse"
+  },
+  {
+    "battery_id": "EV-2026-00145",
+    "chemistry": "NMC",
+    "state_of_health_pct": 93.5,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00146",
+    "chemistry": "LFP",
+    "state_of_health_pct": 73.0,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - recommend second-life reuse"
+  },
+  {
+    "battery_id": "EV-2026-00147",
+    "chemistry": "NCA",
+    "state_of_health_pct": 95.1,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00148",
+    "chemistry": "NMC",
+    "state_of_health_pct": 87.6,
+    "current_recorded_status": "second_life",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00149",
+    "chemistry": "LFP",
+    "state_of_health_pct": 90.0,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00150",
+    "chemistry": "LFP",
+    "state_of_health_pct": 80.4,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00151",
+    "chemistry": "NCA",
+    "state_of_health_pct": 84.8,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00152",
+    "chemistry": "LFP",
+    "state_of_health_pct": 87.8,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00153",
+    "chemistry": "NCA",
+    "state_of_health_pct": 81.8,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00154",
+    "chemistry": "NMC",
+    "state_of_health_pct": 72.7,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - flagged unsuitable for second life, recommend inspection"
+  },
+  {
+    "battery_id": "EV-2026-00155",
+    "chemistry": "LFP",
+    "state_of_health_pct": 86.6,
+    "current_recorded_status": "recycled",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00156",
+    "chemistry": "LFP",
+    "state_of_health_pct": 94.3,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00157",
+    "chemistry": "LFP",
+    "state_of_health_pct": 93.5,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00158",
+    "chemistry": "NCA",
+    "state_of_health_pct": 81.9,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00159",
+    "chemistry": "LFP",
+    "state_of_health_pct": 91.9,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00160",
+    "chemistry": "LFP",
+    "state_of_health_pct": 77.5,
+    "current_recorded_status": "second_life",
+    "recommended_action": "Degraded - recommend second-life reuse"
+  },
+  {
+    "battery_id": "EV-2026-00161",
+    "chemistry": "NMC",
+    "state_of_health_pct": 78.6,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - recommend second-life reuse"
+  },
+  {
+    "battery_id": "EV-2026-00162",
+    "chemistry": "NMC",
+    "state_of_health_pct": 77.6,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - flagged unsuitable for second life, recommend inspection"
+  },
+  {
+    "battery_id": "EV-2026-00163",
+    "chemistry": "LFP",
+    "state_of_health_pct": 84.5,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00164",
+    "chemistry": "LFP",
+    "state_of_health_pct": 97.2,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00165",
+    "chemistry": "NCA",
+    "state_of_health_pct": 98.4,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00166",
+    "chemistry": "NCA",
+    "state_of_health_pct": 79.0,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - recommend second-life reuse"
+  },
+  {
+    "battery_id": "EV-2026-00167",
+    "chemistry": "LFP",
+    "state_of_health_pct": 93.6,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00168",
+    "chemistry": "LFP",
+    "state_of_health_pct": 90.8,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00169",
+    "chemistry": "NCA",
+    "state_of_health_pct": 74.9,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - recommend second-life reuse"
+  },
+  {
+    "battery_id": "EV-2026-00170",
+    "chemistry": "NMC",
+    "state_of_health_pct": 89.6,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00171",
+    "chemistry": "LFP",
+    "state_of_health_pct": 85.3,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00172",
+    "chemistry": "NMC",
+    "state_of_health_pct": 90.1,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00173",
+    "chemistry": "NCA",
+    "state_of_health_pct": 72.8,
+    "current_recorded_status": "second_life",
+    "recommended_action": "Degraded - recommend second-life reuse"
+  },
+  {
+    "battery_id": "EV-2026-00174",
+    "chemistry": "NCA",
+    "state_of_health_pct": 73.4,
+    "current_recorded_status": "recycled",
+    "recommended_action": "Degraded - recommend second-life reuse"
+  },
+  {
+    "battery_id": "EV-2026-00175",
+    "chemistry": "NMC",
+    "state_of_health_pct": 96.6,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00176",
+    "chemistry": "LFP",
+    "state_of_health_pct": 89.3,
+    "current_recorded_status": "second_life",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00177",
+    "chemistry": "NMC",
+    "state_of_health_pct": 79.5,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - recommend second-life reuse"
+  },
+  {
+    "battery_id": "EV-2026-00178",
+    "chemistry": "NMC",
+    "state_of_health_pct": 91.5,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00179",
+    "chemistry": "NMC",
+    "state_of_health_pct": 76.5,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - flagged unsuitable for second life, recommend inspection"
+  },
+  {
+    "battery_id": "EV-2026-00180",
+    "chemistry": "NMC",
+    "state_of_health_pct": 91.9,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00181",
+    "chemistry": "NCA",
+    "state_of_health_pct": 95.8,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00182",
+    "chemistry": "NCA",
+    "state_of_health_pct": 94.2,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00183",
+    "chemistry": "NMC",
+    "state_of_health_pct": 77.1,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - flagged unsuitable for second life, recommend inspection"
+  },
+  {
+    "battery_id": "EV-2026-00184",
+    "chemistry": "LFP",
+    "state_of_health_pct": 78.8,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - recommend second-life reuse"
+  },
+  {
+    "battery_id": "EV-2026-00185",
+    "chemistry": "NCA",
+    "state_of_health_pct": 84.7,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00186",
+    "chemistry": "LFP",
+    "state_of_health_pct": 73.4,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - flagged unsuitable for second life, recommend inspection"
+  },
+  {
+    "battery_id": "EV-2026-00187",
+    "chemistry": "NCA",
+    "state_of_health_pct": 78.9,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - recommend second-life reuse"
+  },
+  {
+    "battery_id": "EV-2026-00188",
+    "chemistry": "NMC",
+    "state_of_health_pct": 70.7,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - flagged unsuitable for second life, recommend inspection"
+  },
+  {
+    "battery_id": "EV-2026-00189",
+    "chemistry": "NMC",
+    "state_of_health_pct": 91.0,
+    "current_recorded_status": "second_life",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00190",
+    "chemistry": "LFP",
+    "state_of_health_pct": 90.3,
+    "current_recorded_status": "recycled",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00191",
+    "chemistry": "NCA",
+    "state_of_health_pct": 88.5,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00192",
+    "chemistry": "NCA",
+    "state_of_health_pct": 88.6,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00193",
+    "chemistry": "NCA",
+    "state_of_health_pct": 83.9,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00194",
+    "chemistry": "NMC",
+    "state_of_health_pct": 97.2,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00195",
+    "chemistry": "LFP",
+    "state_of_health_pct": 74.2,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - recommend second-life reuse"
+  },
+  {
+    "battery_id": "EV-2026-00196",
+    "chemistry": "NCA",
+    "state_of_health_pct": 71.2,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - flagged unsuitable for second life, recommend inspection"
+  },
+  {
+    "battery_id": "EV-2026-00197",
+    "chemistry": "NCA",
+    "state_of_health_pct": 94.5,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00198",
+    "chemistry": "NMC",
+    "state_of_health_pct": 90.3,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00199",
+    "chemistry": "LFP",
+    "state_of_health_pct": 98.4,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00200",
+    "chemistry": "LFP",
+    "state_of_health_pct": 95.8,
+    "current_recorded_status": "second_life",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00201",
+    "chemistry": "NMC",
+    "state_of_health_pct": 96.2,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00202",
+    "chemistry": "LFP",
+    "state_of_health_pct": 73.5,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - flagged unsuitable for second life, recommend inspection"
+  },
+  {
+    "battery_id": "EV-2026-00203",
+    "chemistry": "LFP",
+    "state_of_health_pct": 81.1,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00204",
+    "chemistry": "NCA",
+    "state_of_health_pct": 81.7,
+    "current_recorded_status": "second_life",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00205",
+    "chemistry": "NMC",
+    "state_of_health_pct": 89.2,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00206",
+    "chemistry": "NCA",
+    "state_of_health_pct": 82.2,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00207",
+    "chemistry": "NMC",
+    "state_of_health_pct": 98.7,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00208",
+    "chemistry": "NCA",
+    "state_of_health_pct": 86.1,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00209",
+    "chemistry": "LFP",
+    "state_of_health_pct": 92.1,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00210",
+    "chemistry": "NMC",
+    "state_of_health_pct": 96.9,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00211",
+    "chemistry": "NCA",
+    "state_of_health_pct": 83.8,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00212",
+    "chemistry": "LFP",
+    "state_of_health_pct": 95.6,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00213",
+    "chemistry": "NCA",
+    "state_of_health_pct": 79.0,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - recommend second-life reuse"
+  },
+  {
+    "battery_id": "EV-2026-00214",
+    "chemistry": "NMC",
+    "state_of_health_pct": 75.2,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - flagged unsuitable for second life, recommend inspection"
+  },
+  {
+    "battery_id": "EV-2026-00215",
+    "chemistry": "LFP",
+    "state_of_health_pct": 74.9,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - flagged unsuitable for second life, recommend inspection"
+  },
+  {
+    "battery_id": "EV-2026-00216",
+    "chemistry": "NCA",
+    "state_of_health_pct": 81.9,
+    "current_recorded_status": "second_life",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00217",
+    "chemistry": "NCA",
+    "state_of_health_pct": 95.2,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00218",
+    "chemistry": "LFP",
+    "state_of_health_pct": 86.2,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00219",
+    "chemistry": "LFP",
+    "state_of_health_pct": 93.9,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00220",
+    "chemistry": "LFP",
+    "state_of_health_pct": 94.3,
+    "current_recorded_status": "second_life",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00221",
+    "chemistry": "NMC",
+    "state_of_health_pct": 77.0,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - recommend second-life reuse"
+  },
+  {
+    "battery_id": "EV-2026-00222",
+    "chemistry": "LFP",
+    "state_of_health_pct": 94.8,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00223",
+    "chemistry": "NMC",
+    "state_of_health_pct": 84.4,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00224",
+    "chemistry": "NCA",
+    "state_of_health_pct": 93.1,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00225",
+    "chemistry": "NCA",
+    "state_of_health_pct": 80.7,
+    "current_recorded_status": "second_life",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00226",
+    "chemistry": "NCA",
+    "state_of_health_pct": 74.7,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - flagged unsuitable for second life, recommend inspection"
+  },
+  {
+    "battery_id": "EV-2026-00227",
+    "chemistry": "NMC",
+    "state_of_health_pct": 79.7,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - flagged unsuitable for second life, recommend inspection"
+  },
+  {
+    "battery_id": "EV-2026-00228",
+    "chemistry": "NCA",
+    "state_of_health_pct": 76.6,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - recommend second-life reuse"
+  },
+  {
+    "battery_id": "EV-2026-00229",
+    "chemistry": "NCA",
+    "state_of_health_pct": 72.3,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - recommend second-life reuse"
+  },
+  {
+    "battery_id": "EV-2026-00230",
+    "chemistry": "NCA",
+    "state_of_health_pct": 93.8,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00231",
+    "chemistry": "NMC",
+    "state_of_health_pct": 98.8,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00232",
+    "chemistry": "LFP",
+    "state_of_health_pct": 71.1,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - recommend second-life reuse"
+  },
+  {
+    "battery_id": "EV-2026-00233",
+    "chemistry": "NCA",
+    "state_of_health_pct": 71.1,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - flagged unsuitable for second life, recommend inspection"
+  },
+  {
+    "battery_id": "EV-2026-00234",
+    "chemistry": "LFP",
+    "state_of_health_pct": 71.5,
+    "current_recorded_status": "recycled",
+    "recommended_action": "Degraded - flagged unsuitable for second life, recommend inspection"
+  },
+  {
+    "battery_id": "EV-2026-00235",
+    "chemistry": "NCA",
+    "state_of_health_pct": 84.4,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00236",
+    "chemistry": "NMC",
+    "state_of_health_pct": 75.1,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - flagged unsuitable for second life, recommend inspection"
+  },
+  {
+    "battery_id": "EV-2026-00237",
+    "chemistry": "NMC",
+    "state_of_health_pct": 83.5,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00238",
+    "chemistry": "NMC",
+    "state_of_health_pct": 89.6,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00239",
+    "chemistry": "NCA",
+    "state_of_health_pct": 71.2,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - flagged unsuitable for second life, recommend inspection"
+  },
+  {
+    "battery_id": "EV-2026-00240",
+    "chemistry": "NCA",
+    "state_of_health_pct": 76.8,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - flagged unsuitable for second life, recommend inspection"
+  },
+  {
+    "battery_id": "EV-2026-00241",
+    "chemistry": "NCA",
+    "state_of_health_pct": 90.7,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00242",
+    "chemistry": "NMC",
+    "state_of_health_pct": 74.6,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - recommend second-life reuse"
+  },
+  {
+    "battery_id": "EV-2026-00243",
+    "chemistry": "NCA",
+    "state_of_health_pct": 84.2,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00244",
+    "chemistry": "NMC",
+    "state_of_health_pct": 93.3,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00245",
+    "chemistry": "NCA",
+    "state_of_health_pct": 78.7,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - flagged unsuitable for second life, recommend inspection"
+  },
+  {
+    "battery_id": "EV-2026-00246",
+    "chemistry": "LFP",
+    "state_of_health_pct": 82.4,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00247",
+    "chemistry": "NCA",
+    "state_of_health_pct": 86.5,
+    "current_recorded_status": "second_life",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00248",
+    "chemistry": "NCA",
+    "state_of_health_pct": 83.8,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00249",
+    "chemistry": "NMC",
+    "state_of_health_pct": 89.6,
+    "current_recorded_status": "second_life",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00250",
+    "chemistry": "NCA",
+    "state_of_health_pct": 72.8,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - flagged unsuitable for second life, recommend inspection"
+  },
+  {
+    "battery_id": "EV-2026-00251",
+    "chemistry": "NMC",
+    "state_of_health_pct": 91.7,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00252",
+    "chemistry": "LFP",
+    "state_of_health_pct": 94.0,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00253",
+    "chemistry": "NCA",
+    "state_of_health_pct": 75.8,
+    "current_recorded_status": "second_life",
+    "recommended_action": "Degraded - flagged unsuitable for second life, recommend inspection"
+  },
+  {
+    "battery_id": "EV-2026-00254",
+    "chemistry": "NMC",
+    "state_of_health_pct": 87.3,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00255",
+    "chemistry": "LFP",
+    "state_of_health_pct": 81.1,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00256",
+    "chemistry": "NMC",
+    "state_of_health_pct": 90.3,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00257",
+    "chemistry": "LFP",
+    "state_of_health_pct": 76.0,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - flagged unsuitable for second life, recommend inspection"
+  },
+  {
+    "battery_id": "EV-2026-00258",
+    "chemistry": "LFP",
+    "state_of_health_pct": 75.1,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - flagged unsuitable for second life, recommend inspection"
+  },
+  {
+    "battery_id": "EV-2026-00259",
+    "chemistry": "NMC",
+    "state_of_health_pct": 91.4,
+    "current_recorded_status": "recycled",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00260",
+    "chemistry": "LFP",
+    "state_of_health_pct": 81.8,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00261",
+    "chemistry": "LFP",
+    "state_of_health_pct": 86.7,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00262",
+    "chemistry": "NCA",
+    "state_of_health_pct": 89.9,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00263",
+    "chemistry": "LFP",
+    "state_of_health_pct": 94.5,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00264",
+    "chemistry": "NMC",
+    "state_of_health_pct": 87.5,
+    "current_recorded_status": "second_life",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00265",
+    "chemistry": "LFP",
+    "state_of_health_pct": 84.2,
+    "current_recorded_status": "second_life",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00266",
+    "chemistry": "LFP",
+    "state_of_health_pct": 88.7,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00267",
+    "chemistry": "LFP",
+    "state_of_health_pct": 87.4,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00268",
+    "chemistry": "NCA",
+    "state_of_health_pct": 93.4,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00269",
+    "chemistry": "NCA",
+    "state_of_health_pct": 94.3,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00270",
+    "chemistry": "NMC",
+    "state_of_health_pct": 84.5,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00271",
+    "chemistry": "NMC",
+    "state_of_health_pct": 75.0,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - flagged unsuitable for second life, recommend inspection"
+  },
+  {
+    "battery_id": "EV-2026-00272",
+    "chemistry": "NCA",
+    "state_of_health_pct": 88.3,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00273",
+    "chemistry": "NMC",
+    "state_of_health_pct": 73.1,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - flagged unsuitable for second life, recommend inspection"
+  },
+  {
+    "battery_id": "EV-2026-00274",
+    "chemistry": "LFP",
+    "state_of_health_pct": 90.9,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00275",
+    "chemistry": "NCA",
+    "state_of_health_pct": 72.1,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - flagged unsuitable for second life, recommend inspection"
+  },
+  {
+    "battery_id": "EV-2026-00276",
+    "chemistry": "NMC",
+    "state_of_health_pct": 89.9,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00277",
+    "chemistry": "NCA",
+    "state_of_health_pct": 82.0,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00278",
+    "chemistry": "LFP",
+    "state_of_health_pct": 74.2,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - recommend second-life reuse"
+  },
+  {
+    "battery_id": "EV-2026-00279",
+    "chemistry": "NMC",
+    "state_of_health_pct": 76.4,
+    "current_recorded_status": "second_life",
+    "recommended_action": "Degraded - flagged unsuitable for second life, recommend inspection"
+  },
+  {
+    "battery_id": "EV-2026-00280",
+    "chemistry": "NCA",
+    "state_of_health_pct": 83.7,
+    "current_recorded_status": "second_life",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00281",
+    "chemistry": "NMC",
+    "state_of_health_pct": 80.1,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00282",
+    "chemistry": "NMC",
+    "state_of_health_pct": 82.5,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00283",
+    "chemistry": "LFP",
+    "state_of_health_pct": 99.3,
+    "current_recorded_status": "second_life",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00284",
+    "chemistry": "NCA",
+    "state_of_health_pct": 83.0,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00285",
+    "chemistry": "NMC",
+    "state_of_health_pct": 76.8,
+    "current_recorded_status": "second_life",
+    "recommended_action": "Degraded - flagged unsuitable for second life, recommend inspection"
+  },
+  {
+    "battery_id": "EV-2026-00286",
+    "chemistry": "NMC",
+    "state_of_health_pct": 90.8,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00287",
+    "chemistry": "LFP",
+    "state_of_health_pct": 84.7,
+    "current_recorded_status": "second_life",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00288",
+    "chemistry": "NMC",
+    "state_of_health_pct": 85.9,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00289",
+    "chemistry": "NMC",
+    "state_of_health_pct": 83.9,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00290",
+    "chemistry": "LFP",
+    "state_of_health_pct": 92.1,
+    "current_recorded_status": "second_life",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00291",
+    "chemistry": "LFP",
+    "state_of_health_pct": 79.6,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - flagged unsuitable for second life, recommend inspection"
+  },
+  {
+    "battery_id": "EV-2026-00292",
+    "chemistry": "LFP",
+    "state_of_health_pct": 96.8,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00293",
+    "chemistry": "LFP",
+    "state_of_health_pct": 83.3,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00294",
+    "chemistry": "NMC",
+    "state_of_health_pct": 76.8,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - flagged unsuitable for second life, recommend inspection"
+  },
+  {
+    "battery_id": "EV-2026-00295",
+    "chemistry": "NMC",
+    "state_of_health_pct": 83.2,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00296",
+    "chemistry": "NMC",
+    "state_of_health_pct": 99.3,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00297",
+    "chemistry": "NCA",
+    "state_of_health_pct": 87.5,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00298",
+    "chemistry": "NCA",
+    "state_of_health_pct": 70.4,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Degraded - flagged unsuitable for second life, recommend inspection"
+  },
+  {
+    "battery_id": "EV-2026-00299",
+    "chemistry": "NCA",
+    "state_of_health_pct": 84.2,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  },
+  {
+    "battery_id": "EV-2026-00300",
+    "chemistry": "LFP",
+    "state_of_health_pct": 84.8,
+    "current_recorded_status": "in_use",
+    "recommended_action": "Healthy - fit for continued EV use"
+  }
+]
